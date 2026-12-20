@@ -27,4 +27,4 @@ The demo grows in tagged steps. Check out a tag to see the flock at that stage.
 The [`simd-quadtree`](https://github.com/ulfben/boids_workshop/tree/simd-quadtree) branch is an experiment that uses SIMD for the quadtree’s intersection tests.
 
 ## License
-Released under a permissive licence. See [LICENSE.txt](LICENSE.txt).
+Released under the [MIT License](LICENSE.txt).
